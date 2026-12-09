@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="342dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/panel_bg"
+    android:elevation="12dp"
+    android:orientation="vertical"
+    android:padding="11dp">
+
+    <!-- Header Row: Mode Toggle + Mic + Lang + Listen + Close -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPanelMode"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="#DBEAFE"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="💼 Work"
+            android:textAllCaps="false"
+            android:textColor="#1E3A8A"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnPanelMic"
+            android:layout_width="36dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#FEF3C7"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="🎤"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnPanelLang"
+            android:layout_width="42dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#E2E8F0"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="EN"
+            android:textAllCaps="false"
+            android:textColor="#0F172A"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnPanelSpeak"
+            android:layout_width="34dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#E2E8F0"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="🔊"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnPanelClose"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:backgroundTint="#FEE2E2"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="✕"
+            android:textColor="#B91C1C"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Primary Action Row: Fix | Draft | Translate | Reply -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPanelFix"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:backgroundTint="#2563EB"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="✨ Fix"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnPanelDraft"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:backgroundTint="#0F766E"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="📝 Draft"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnPanelTranslate"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1.15"
+            android:backgroundTint="#0284C7"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="🌐 Transl"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnPanelReply"
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_weight="1"
+            android:backgroundTint="#7C3AED"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="💬 Reply"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Quick Reply Intent Chips -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/chipYes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/intent_chip_bg"
+                android:paddingStart="9dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="9dp"
+                android:paddingBottom="4dp"
+                android:text="👍 Yes / Agree"
+                android:textColor="#581C87"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/chipBusy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/intent_chip_bg"
+                android:paddingStart="9dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="9dp"
+                android:paddingBottom="4dp"
+                android:text="⏳ Busy / Later"
+                android:textColor="#581C87"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/chipAsk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/intent_chip_bg"
+                android:paddingStart="9dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="9dp"
+                android:paddingBottom="4dp"
+                android:text="❓ Ask Details"
+                android:textColor="#581C87"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/chipNo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/intent_chip_bg"
+                android:paddingStart="9dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="9dp"
+                android:paddingBottom="4dp"
+                android:text="🙏 Polite No"
+                android:textColor="#581C87"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Status / Score Box -->
+    <TextView
+        android:id="@+id/tvPanelStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:background="#EFF6FF"
+        android:padding="7dp"
+        android:text="Type with Gboard or tap 🎤, then choose Fix, Draft, Transl, or Reply."
+        android:textColor="#1E3A8A"
+        android:textSize="12sp" />
+
+    <!-- Scrollable Results -->
+    <ScrollView
+        android:id="@+id/panelResultsScroll"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginTop="7dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/panelResultsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+</LinearLayout>

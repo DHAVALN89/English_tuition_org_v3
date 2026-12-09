@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">English Tuition Assistant</string>
+    <string name="service_name">English Tuition Floating Bubble</string>
+    <string name="accessibility_service_description">Shows a Grammarly-style floating bubble while you use Gboard in WhatsApp and Gmail so you can Fix, Draft, Translate, Speak, or Read &amp; Reply with one tap.</string>
+</resources>
